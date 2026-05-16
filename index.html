@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="학생 개발자 이수열의 포트폴리오 — 프로젝트와 연락처" />
+  <title>Do it! | 이수열</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=Outfit:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="홈으로 이동">
+        <span class="logo__text">Do it</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="메뉴 열기"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="주요 메뉴">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow">학생 개발자 이수열</p>
+          <h1 class="hero__title">
+            안녕하세요,<br />
+            <em>학생 개발자</em><br />
+            이수열입니다.
+          </h1>
+          <p class="hero__desc">
+            궁금한 것은 끝까지 파고들고, 막히면 다시 시도합니다.
+            Do it! — 그 마음으로 코드와 프로젝트를 만들어 갑니다.
+          </p>
+          <div class="hero__actions">
+            <a href="#about" class="btn btn--primary">소개 보기</a>
+            <a href="#projects" class="btn btn--ghost">프로젝트 보기</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80"
+              alt="작업 공간에서 노트북을 사용하는 모습"
+              class="hero__image"
+              width="640"
+              height="480"
+              loading="eager"
+            />
+            <div class="hero__image-accent" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__visual">
+          <div class="about__image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"
+              alt="이수열 프로필"
+              class="about__image"
+              width="400"
+              height="400"
+              loading="lazy"
+            />
+          </div>
+        </div>
+        <div class="about__content">
+          <header class="section__header section__header--left about__header">
+            <p class="section__eyebrow">About Me</p>
+            <h2 class="section__title">저는 이런 사람입니다</h2>
+          </header>
+          <p class="about__lead">
+            학교에서 배운 것을 넘어, 스스로 공부하며 웹 개발의 기초를 쌓아 가고 있는
+            <strong>학생 개발자 이수열</strong>입니다.
+          </p>
+          <p class="about__text">
+            처음에는 작은 화면도, 버튼 하나도 어렵게 느껴졌지만, 직접 만들어 보며
+            HTML·CSS·JavaScript가 어떻게 연결되는지 이해하게 되었습니다.
+            완벽하지 않아도 괜찮다고 생각합니다. 중요한 것은 멈추지 않고
+            <em>Do it!</em> 하며 한 걸음씩 나아가는 것입니다.
+          </p>
+          <p class="about__text">
+            팀 프로젝트에서는 의견을 나누고, 맡은 부분은 끝까지 책임지려고 합니다.
+            사용자가 편하게 쓸 수 있는 화면을 만드는 것에 관심이 많고,
+            앞으로는 더 많은 기술을 배워 실제로 도움이 되는 서비스를 만들고 싶습니다.
+          </p>
+          <ul class="about__tags" aria-label="관심 분야">
+            <li class="about__tag">웹 개발</li>
+            <li class="about__tag">UI/UX</li>
+            <li class="about__tag">협업</li>
+            <li class="about__tag">꾸준한 학습</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary">연락하기</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Selected Work</p>
+          <h2 class="section__title">프로젝트</h2>
+          <p class="section__desc">
+            최근에 작업한 프로젝트입니다. 각 카드를 클릭하면 상세를 확인할 수 있습니다.
+          </p>
+        </header>
+
+        <div class="projects__grid">
+          <article class="project-card" tabindex="0">
+            <div class="project-card__thumb">
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80"
+                alt="대시보드 UI 프로젝트"
+                width="400"
+                height="260"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag">React · TypeScript</span>
+              <h3 class="project-card__title">Analytics Dashboard</h3>
+              <p class="project-card__text">
+                실시간 데이터 시각화와 필터링이 가능한 관리자 대시보드입니다.
+              </p>
+              <a href="#" class="project-card__link">자세히 보기 →</a>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0">
+            <div class="project-card__thumb">
+              <img
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80"
+                alt="코드 에디터 프로젝트"
+                width="400"
+                height="260"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag">Node.js · MongoDB</span>
+              <h3 class="project-card__title">Dev Notes API</h3>
+              <p class="project-card__text">
+                마크다운 노트를 저장·공유할 수 있는 REST API와 클라이언트 앱입니다.
+              </p>
+              <a href="#" class="project-card__link">자세히 보기 →</a>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0">
+            <div class="project-card__thumb">
+              <img
+                src="https://images.unsplash.com/photo-1551650972-87deedd944c3?w=600&q=80"
+                alt="모바일 앱 UI 프로젝트"
+                width="400"
+                height="260"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag">CSS · Vanilla JS</span>
+              <h3 class="project-card__title">Focus Timer</h3>
+              <p class="project-card__text">
+                뽀모도로 기법을 활용한 집중 타이머 PWA. 오프라인에서도 동작합니다.
+              </p>
+              <a href="#" class="project-card__link">자세히 보기 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact__grid">
+        <header class="section__header section__header--left">
+          <p class="section__eyebrow">Get in Touch</p>
+          <h2 class="section__title">Contact</h2>
+          <p class="section__desc">
+            프로젝트 제안이나 협업 문의를 남겨 주세요. 빠르게 답변 드리겠습니다.
+          </p>
+        </header>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">이름</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="form-input"
+              placeholder="홍길동"
+              required
+              autocomplete="name"
+            />
+            <span class="form-error" id="nameError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">이메일</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="form-input"
+              placeholder="hello@example.com"
+              required
+              autocomplete="email"
+            />
+            <span class="form-error" id="emailError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">메시지</label>
+            <textarea
+              id="message"
+              name="message"
+              class="form-input form-input--textarea"
+              placeholder="문의 내용을 입력해 주세요."
+              rows="5"
+              required
+            ></textarea>
+            <span class="form-error" id="messageError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">메시지 보내기</button>
+          <p class="form-success" id="formSuccess" hidden role="status">
+            메시지가 전송되었습니다. 감사합니다!
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; <span id="year"></span> Do it! · 이수열. All rights reserved.</p>
+      <div class="footer__social">
+        <a href="#" class="footer__link" aria-label="GitHub">GitHub</a>
+        <a href="#" class="footer__link" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
